@@ -1,5 +1,6 @@
 Welcome to the tensorrt_tutorials wiki!
-## Install
+## nvidia_tftrt_dli_resource
+### Install
 * Download [trained model data](https://drive.google.com/file/d/1i6zDpkMPjrwVwmMErAR6k0zrM_4teACP/view?usp=sharing)
 * Extract trained model data
   ```
@@ -24,6 +25,16 @@ Welcome to the tensorrt_tutorials wiki!
   │   ├── test_result_FP32
   │   └── test_result_INT8
   ```
+### Run
+* Build optimized model based on native trained frozen model
+```
+$ python3 test_ball_detection.py
+```
+* Restore & run
+```
+$ python3 test_ball_detection_restore.py
+```
+
 ## References
 * nvidia DLI
   * https://courses.nvidia.com/courses/course-v1:DLI+L-FX-18+V1/about
