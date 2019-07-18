@@ -1,6 +1,14 @@
 Welcome to the tensorrt_tutorials wiki!
 ## nvidia_tftrt_dli_resource
 ### Install
+* Download `tensorflow/models`
+  ```
+  git clone https://github.com/tensorflow/models.git 
+  ```
+* Edit `.bashrc`
+  ```
+  export PYTHONPATH=$PYTHONPATH:<your_path>/tensorflow/models:<your_path>/tensorflow/models/research:<your_path>/tensorflow/models/research/slim
+  ```  
 * Download [trained model data](https://drive.google.com/file/d/1i6zDpkMPjrwVwmMErAR6k0zrM_4teACP/view?usp=sharing)
 * Extract trained model data
   ```
