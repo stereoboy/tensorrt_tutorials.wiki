@@ -1,6 +1,10 @@
 Welcome to the tensorrt_tutorials wiki!
 ## nvidia_tftrt_dli_resource
 ### Install
+* Download [base trained data & label data](https://github.com/stereoboy/tensorrt_tutorials/releases/download/v0.1.0/tensorrt_tutorials_data.tar.gz)
+
+#### nvidia_tftrt_blog_sample
+#### nvidia_tftrt_dli_resource
 * Download `tensorflow/models`
   ```
   git clone https://github.com/tensorflow/models.git 
