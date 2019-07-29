@@ -2,7 +2,20 @@ Welcome to the tensorrt_tutorials wiki!
 ## nvidia_tftrt_dli_resource
 ### Install
 * Download and extract [base trained data & label data](https://github.com/stereoboy/tensorrt_tutorials/releases/download/v0.1.0/tensorrt_tutorials_data.tar.gz)
-
+```
+<path>/tensorrt_tutorials $ tar xzvf tensorrt_tutorials_data.tar.gz 
+./nvidia_tftrt_blog_sample/resnetV150_frozen.pb
+./nvidia_tftrt_blog_sample/resnetV150_TRTFP16.pb
+./nvidia_tftrt_blog_sample/resnetV150_TRTFP32.pb
+./nvidia_tftrt_blog_sample/resnetV150_TRTINT8Calib.pb
+./nvidia_tftrt_blog_sample/resnetV150_TRTINT8.pb
+./nvidia_tftrt_dli_resource/tensorrt/coco/annotations/captions_train2017.json
+./nvidia_tftrt_dli_resource/tensorrt/coco/annotations/captions_val2017.json
+./nvidia_tftrt_dli_resource/tensorrt/coco/annotations/instances_train2017.json
+./nvidia_tftrt_dli_resource/tensorrt/coco/annotations/instances_val2017.json
+./nvidia_tftrt_dli_resource/tensorrt/coco/annotations/person_keypoints_train2017.json
+./nvidia_tftrt_dli_resource/tensorrt/coco/annotations/person_keypoints_val2017.json
+```
 #### nvidia_tftrt_blog_sample
 #### nvidia_tftrt_dli_resource
 * Download `tensorflow/models`
