@@ -26,6 +26,11 @@ Welcome to the tensorrt_tutorials wiki!
   ```
   export PYTHONPATH=$PYTHONPATH:<your_path>/tensorflow/models:<your_path>/tensorflow/models/research:<your_path>/tensorflow/models/research/slim
   ```  
+* Follow the [instruction](https://github.com/tensorflow/models/blob/master/research/object_detection/g3doc/installation.md#protobuf-compilation)
+  ```
+  # From tensorflow/models/research/
+  protoc object_detection/protos/*.proto --python_out=.
+  ```
 * Download [trained model data](https://drive.google.com/file/d/1i6zDpkMPjrwVwmMErAR6k0zrM_4teACP/view?usp=sharing)
 * Extract trained model data
   ```
