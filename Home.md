@@ -31,7 +31,10 @@ Welcome to the tensorrt_tutorials wiki!
   # From tensorflow/models/research/
   protoc object_detection/protos/*.proto --python_out=.
   ```
-* Download [trained model data](https://drive.google.com/file/d/1i6zDpkMPjrwVwmMErAR6k0zrM_4teACP/view?usp=sharing)
+* Download trained model data 
+  * [pet_face_detection](https://github.com/stereoboy/tensorrt_tutorials/releases/download/v0.1.0/pet_models.tar.gz)
+  * [ball_detection](https://github.com/stereoboy/tensorrt_tutorials/releases/download/v0.1.0/ball_models.tar.gz)
+
 * Extract trained model data
   ```
   $ cd ./nvidia_tftrt_dli_resource
