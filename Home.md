@@ -5,7 +5,7 @@
 * https://docs.nvidia.com/deeplearning/frameworks/tensorflow-release-notes/running.html#running
 ```
 $ docker build  -f ./docker/Dockerfile -t jylee/tf-trt .
-$ docker run --gpus all  --rm --name tf-trt -it -v ~/work2:/work2  jylee/tf-trt /bin/bash
+$ docker run --gpus all --privileged --rm --name tf-trt -it -v ~/work2:/work2  jylee/tf-trt /bin/bash
 ```
 ### tensorflow 1.13.1-gpu-py3-jupyter
 * tensorflow 1.13.1
