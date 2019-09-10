@@ -1,5 +1,5 @@
 ## Docker Setup
-### nvcr.io/nvidia/tensorflow:19.08-py3
+### Nvidia Tensorflow Container 19.08 (nvcr.io/nvidia/tensorflow:19.08-py3)
 * tensorflow 1.14.0
 * tensorRT 5.1.5.0
 * https://docs.nvidia.com/deeplearning/frameworks/tensorflow-release-notes/running.html#running
@@ -11,7 +11,6 @@ $ docker run --gpus all  --rm --name tf-trt -it -v ~/work2:/work2  jylee/tf-trt 
 * tensorflow 1.13.1
 * tensorRT 5.0.5
 * https://docs.nvidia.com/deeplearning/frameworks/tf-trt-release-notes/introduction.html#introduction
-* 
 ### Nvidia TensorRT Container 19.02
 * https://docs.nvidia.com/deeplearning/sdk/tensorrt-container-release-notes/rel_19-02.html#rel_19-02
 * TensorRT 5.0.2
