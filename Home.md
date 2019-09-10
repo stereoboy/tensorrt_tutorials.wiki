@@ -7,11 +7,13 @@
 $ docker build  -f ./docker/Dockerfile -t jylee/tf-trt .
 $ docker run --gpus all --privileged --rm --name tf-trt -it -v ~/work2:/work2  jylee/tf-trt /bin/bash
 ```
-### tensorflow 1.13.1-gpu-py3-jupyter
+
+### Deprecated
+#### tensorflow 1.13.1-gpu-py3-jupyter
 * tensorflow 1.13.1
 * tensorRT 5.0.5
 * https://docs.nvidia.com/deeplearning/frameworks/tf-trt-release-notes/introduction.html#introduction
-### Nvidia TensorRT Container 19.02
+#### Nvidia TensorRT Container 19.02
 * https://docs.nvidia.com/deeplearning/sdk/tensorrt-container-release-notes/rel_19-02.html#rel_19-02
 * TensorRT 5.0.2
   * https://docs.nvidia.com/deeplearning/sdk/tensorrt-release-notes/tensorrt-5.html#rel_5-0-2
