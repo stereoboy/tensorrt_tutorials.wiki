@@ -1,4 +1,20 @@
-Welcome to the tensorrt_tutorials wiki!
+## Docker Setup
+```
+pip3 install tensorflow-gpu==1.13.1
+pip3 install matplotlib
+pip install tqdm
+```
+```
+$ docker pull nvcr.io/nvidia/tensorrt:19.02-py3
+$ docker run --gpus all --name tensorrt_tutorial -u $(id -u):$(id -u) -it -v <src_path>:/work -w /work nvcr.io/nvidia/tensorrt:19.02-py3 /bin/bash
+```
+
+### Tips
+```Dockerfile
+RUN useradd -rm -d /home/ubuntu -s /bin/bash -g root -G sudo -u 1000 ubuntu
+USER ubuntu
+WORKDIR /home/ubuntu
+```
 ## nvidia_tftrt_dli_resource
 ### Install
 * Download and extract [base trained data & label data](https://github.com/stereoboy/tensorrt_tutorials/releases/download/v0.1.0/tensorrt_tutorials_data.tar.gz)
