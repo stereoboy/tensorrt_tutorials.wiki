@@ -1,4 +1,10 @@
 ## Docker Setup
+* Container
+  * https://docs.nvidia.com/deeplearning/sdk/tensorrt-container-release-notes/rel_19-02.html#rel_19-02
+  * TensorRT
+    * https://docs.nvidia.com/deeplearning/sdk/tensorrt-release-notes/tensorrt-5.html#rel_5-0-2
+    * Matched tensorflow version 1.9
+    * CUDA 10.0
 ```
 pip3 install tensorflow-gpu==1.13.1
 pip3 install matplotlib
