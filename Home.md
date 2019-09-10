@@ -101,7 +101,21 @@ $ python3 test_ball_detection.py
 ```
 $ python3 test_ball_detection_restore.py
 ```
-
+### Profiling
+* need option `--privileged`
+* use `tensorflow` log
+  * open chrome
+    * type `chrome://tracing` on chrome browser
+    * load `*.json` file
+* `nvvp` (https://docs.nvidia.com/cuda/profiler-users-guide/index.html#visual)
+  * get profile
+    ```
+    nvprof --analysis-metrics -o test.nvprof python3 ./test_ball_detection_restore.py
+    ```
+  * visualize
+    ```
+    $ nvvp -vm /usr/lib/jvm/java-8-openjdk-amd64/jre/bin/java  test.nvprof
+    ```
 ## References
 * nvidia DLI
   * https://courses.nvidia.com/courses/course-v1:DLI+L-FX-18+V1/about
