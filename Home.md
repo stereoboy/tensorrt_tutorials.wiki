@@ -1,7 +1,7 @@
 ## Docker Setup
 * Container
   * https://docs.nvidia.com/deeplearning/sdk/tensorrt-container-release-notes/rel_19-02.html#rel_19-02
-  * TensorRT
+  * TensorRT 5.0.2
     * https://docs.nvidia.com/deeplearning/sdk/tensorrt-release-notes/tensorrt-5.html#rel_5-0-2
     * Matched tensorflow version 1.9
     * CUDA 10.0
