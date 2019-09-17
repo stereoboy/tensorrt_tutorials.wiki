@@ -5,6 +5,8 @@
   * https://www.tensorflow.org/install/lang_c
 * How to bazel-build-c-project-with-tensorflow
   * https://stackoverflow.com/questions/53254061/failing-to-bazel-build-c-project-with-tensorflow-as-a-dependency
+* How-to-build-and-use-google-tensorflow-c-api
+  * https://stackoverflow.com/questions/33620794/how-to-build-and-use-google-tensorflow-c-api
 * Bazel
   * Basic Tutorials
     * https://docs.bazel.build/versions/master/tutorial/cpp.html
