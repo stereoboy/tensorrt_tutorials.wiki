@@ -8,3 +8,10 @@
     * https://docs.bazel.build/versions/master/tutorial/cpp.html
   * Working with external dependencies
     * https://docs.bazel.build/versions/master/external.html
+* Build and install TensorFlow C++ API library 
+  * https://github.com/FloopCZ/tensorflow_cc
+  * https://joikhyun.tistory.com/22
+* Usage
+  * Loading a TensorFlow graph with the C++ API
+    * https://medium.com/jim-fleming/loading-a-tensorflow-graph-with-the-c-api-4caaff88463f
+
