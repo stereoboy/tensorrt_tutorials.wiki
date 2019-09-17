@@ -3,6 +3,8 @@
   * https://www.tensorflow.org/guide/extend/cc
   * https://www.tensorflow.org/versions/r1.13/api_docs/cc#members
   * https://www.tensorflow.org/install/lang_c
+* How to bazel-build-c-project-with-tensorflow
+  * https://stackoverflow.com/questions/53254061/failing-to-bazel-build-c-project-with-tensorflow-as-a-dependency
 * Bazel
   * Basic Tutorials
     * https://docs.bazel.build/versions/master/tutorial/cpp.html
