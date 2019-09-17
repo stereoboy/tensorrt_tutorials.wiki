@@ -10,6 +10,8 @@
     * https://docs.bazel.build/versions/master/tutorial/cpp.html
   * Working with external dependencies
     * https://docs.bazel.build/versions/master/external.html
+  * Older versioned Bazel Install
+    * https://github.com/bazelbuild/continuous-integration/issues/128
 * Build and install TensorFlow C++ API library 
   * https://github.com/FloopCZ/tensorflow_cc
   * https://joikhyun.tistory.com/22
