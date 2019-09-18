@@ -21,7 +21,7 @@
   * Loading a TensorFlow graph with the C++ API
     * https://medium.com/jim-fleming/loading-a-tensorflow-graph-with-the-c-api-4caaff88463f
 
-* TensorRT Python API Doc
+* TensorRT Python API Doc `python3-libnvinfer-dev`
   * https://docs.nvidia.com/deeplearning/sdk/tensorrt-api/python_api/index.html
 ## Related Isseues
 * Running inference with TensorRT optimized protobuf using C++ API
