@@ -20,4 +20,6 @@
 * Usage
   * Loading a TensorFlow graph with the C++ API
     * https://medium.com/jim-fleming/loading-a-tensorflow-graph-with-the-c-api-4caaff88463f
-
+## Related Isseues
+* Running inference with TensorRT optimized protobuf using C++ API
+  * https://github.com/tensorflow/tensorflow/issues/22005
