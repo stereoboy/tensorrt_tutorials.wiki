@@ -3,3 +3,10 @@
   * https://docs.nvidia.com/deeplearning/sdk/tensorrt-api/python_api/index.html
 * Python script converting `*.pb` to `*.uff`
   * https://devtalk.nvidia.com/default/topic/1044942/tensorrt/write-and-read-a-uff-model/
+
+# How to TensorRT Samples
+* There are two resources below
+  * `/usr/src/tensorrt/samples` after install tensorrt (`nv-tensorrt-repo-ubuntu1804-cuda10.0-trt5.1.5.0-ga-20190427_1-1_amd64.deb`)
+  * https://github.com/NVIDIA/TensorRT.git
+  * Source code are slightly different.
+
