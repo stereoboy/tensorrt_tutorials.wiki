@@ -68,6 +68,10 @@ WORKDIR /home/ubuntu
   # From tensorflow/models/research/
   protoc object_detection/protos/*.proto --python_out=.
   ```
+  * Setups for Jetson Pack
+  ```
+  sudo apt-get install libfreetype6-dev
+  ```
 * Download trained model data 
   * [pet_face_detection](https://github.com/stereoboy/tensorrt_tutorials/releases/download/v0.1.0/pet_models.tar.gz)
   * [ball_detection](https://github.com/stereoboy/tensorrt_tutorials/releases/download/v0.1.0/ball_models.tar.gz)
