@@ -63,6 +63,7 @@ WORKDIR /home/ubuntu
   export PYTHONPATH=$PYTHONPATH:<your_path>/tensorflow/models:<your_path>/tensorflow/models/research:<your_path>/tensorflow/models/research/slim
   ```  
 * Follow the [instruction](https://github.com/tensorflow/models/blob/master/research/object_detection/g3doc/installation.md#protobuf-compilation)
+  * **Jetson Pack for Xavier uses Ubuntu 16.04, not 18.04. Must follow the guide for 16.04.**
   ```
   # From tensorflow/models/research/
   protoc object_detection/protos/*.proto --python_out=.
