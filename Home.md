@@ -72,6 +72,10 @@ WORKDIR /home/ubuntu
   ```
   sudo apt-get install libfreetype6-dev
   ```
+* install additional package
+  ```
+  pip3 install --user tqdm
+  ```
 * Download trained model data 
   * [pet_face_detection](https://github.com/stereoboy/tensorrt_tutorials/releases/download/v0.1.0/pet_models.tar.gz)
   * [ball_detection](https://github.com/stereoboy/tensorrt_tutorials/releases/download/v0.1.0/ball_models.tar.gz)
