@@ -35,8 +35,7 @@ RUN useradd -rm -d /home/ubuntu -s /bin/bash -g root -G sudo -u 1000 ubuntu
 USER ubuntu
 WORKDIR /home/ubuntu
 ```
-## nvidia_tftrt_dli_resource
-### Install
+## Setup
 * Download and extract [base trained data & label data](https://github.com/stereoboy/tensorrt_tutorials/releases/download/v0.1.0/tensorrt_tutorials_data.tar.gz)
 ```
 <path>/tensorrt_tutorials $ tar xzvf tensorrt_tutorials_data.tar.gz 
@@ -52,14 +51,20 @@ WORKDIR /home/ubuntu
 ./nvidia_tftrt_dli_resource/tensorrt/coco/annotations/person_keypoints_train2017.json
 ./nvidia_tftrt_dli_resource/tensorrt/coco/annotations/person_keypoints_val2017.json
 ```
-#### nvidia_tftrt_blog_sample
-#### nvidia_tftrt_dli_resource
-* Download `tensorflow/models`
+* Edit `.bashrc`
+  ```sh
+  export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/cuda/lib64:/usr/local/cuda/extras/CUPTI/lib64/
   ```
+### nvidia_tftrt_blog_sample
+* -
+### nvidia_tftrt_dli_resource
+* Download `tensorflow/models`
+  ```sh
   git clone https://github.com/tensorflow/models.git 
   ```
 * Edit `.bashrc`
-  ```
+  ```sh
+  export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/cuda/lib64:/usr/local/cuda/extras/CUPTI/lib64/
   export PYTHONPATH=$PYTHONPATH:<your_path>/tensorflow/models:<your_path>/tensorflow/models/research:<your_path>/tensorflow/models/research/slim
   ```  
 * Follow the [instruction](https://github.com/tensorflow/models/blob/master/research/object_detection/g3doc/installation.md#protobuf-compilation)
