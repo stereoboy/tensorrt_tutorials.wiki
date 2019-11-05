@@ -9,6 +9,10 @@
   * MAXN Mode
 * Result Table
 
+<table>
+<tr><th>Trial #1</th><th>Trial #2</th><th>Trial #3</th></tr>
+<tr><td>
+
 |  Name  |  Mean (ms) |  Std (ms)  |
 |  ----  |  --------- |  --------  |
 | Natv#0 | 18.0407     | 1.5675     |
@@ -19,6 +23,8 @@
 | FP16#1 | 15.3136     | 1.4678     |
 | INT8#0 | 10.4240     | 0.9057     |
 | INT8#1 | 8.8822     | 0.5607     |
+
+</td><td>
 
 |  Name  |  Mean (ms) |  Std (ms)  |
 |  ----  |  --------- |  --------  |
@@ -31,6 +37,8 @@
 | INT8#0 | 10.1969     | 0.4127     |
 | INT8#1 | 9.1894     | 0.8966     |
 
+</td><td>
+
 |  Name  |  Mean (ms) |  Std (ms)  |
 |  ----  |  --------- |  --------  |
 | Natv#0 | 17.0739     | 1.1801     |
@@ -42,6 +50,7 @@
 | INT8#0 | 10.1200     | 0.2725     |
 | INT8#1 | 9.7463     | 0.9396     |
 
+</td></tr> </table>
 
 ## 2019-10-25
 * Configuration
@@ -65,6 +74,10 @@
   * 15W Mode
 * Result Table
 
+<table>
+<tr><th>Trial #1</th><th>Trial #2</th></tr>
+<tr><td>
+
 |  Name  |  Mean (ms) |  Std (ms)  |
 |  ----  |  --------- |  --------  |
 | Natv#0 | 41.7748     | 6.9097     |
@@ -76,6 +89,8 @@
 | INT8#0 | 19.4189     | 3.4396     |
 | INT8#1 | 18.7908     | 2.2428     |
 
+</td><td>
+
 |  Name  |  Mean (ms) |  Std (ms)  |
 |  ----  |  --------- |  --------  |
 | Natv#0 | 38.1453     | 7.6432     |
@@ -86,6 +101,8 @@
 | FP16#1 | 21.7024     | 3.6961     |
 | INT8#0 | 19.7741     | 4.8653     |
 | INT8#1 | 18.7835     | 2.9968     |
+
+</td></tr> </table>
 
 * Configuration
   * frozen_model: frozen_model_1008.tar.gz
