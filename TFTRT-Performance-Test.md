@@ -3,6 +3,56 @@
 ## 2019-11-05
 ### Xavier
 * Configuration
+  * frozen_model: frozen_model_0904.tar.gz
+  * name: Xavier major: 7 minor: 2 memoryClockRate(GHz): 1.5
+  * 300x300 input image
+  * MAXN Mode
+* Result Table
+
+<table>
+<tr><th>Trial #1</th><th>Trial #2</th><th>Trial #3</th></tr>
+<tr><td>
+
+|  Name  |  Mean (ms) |  Std (ms)  |
+|  ----  |  --------- |  --------  |
+| Natv#0 | 20.0416     | 0.9858     |
+| Natv#1 | 18.9449     | 0.7709     |
+| FP32#0 | 27.2432     | 3.3402     |
+| FP32#1 | 23.7674     | 0.7835     |
+| FP16#0 | 19.0582     | 1.5879     |
+| FP16#1 | 18.6779     | 2.0141     |
+| INT8#0 | 10.4087     | 1.2848     |
+| INT8#1 | 10.6936     | 0.4231     |
+
+</td><td>
+
+|  Name  |  Mean (ms) |  Std (ms)  |
+|  ----  |  --------- |  --------  |
+| Natv#0 | 19.5856     | 0.8420     |
+| Natv#1 | 19.3598     | 0.8683     |
+| FP32#0 | 27.0863     | 3.1778     |
+| FP32#1 | 23.7116     | 1.7262     |
+| FP16#0 | 23.5981     | 0.8641     |
+| FP16#1 | 21.4816     | 3.2198     |
+| INT8#0 | 11.4910     | 0.4890     |
+| INT8#1 | 10.1934     | 0.3754     |
+
+</td><td>
+
+|  Name  |  Mean (ms) |  Std (ms)  |
+|  ----  |  --------- |  --------  |
+| Natv#0 | 19.8911     | 0.9115     |
+| Natv#1 | 18.9219     | 0.8420     |
+| FP32#0 | 28.1443     | 1.5136     |
+| FP32#1 | 20.6074     | 1.1272     |
+| FP16#0 | 23.6305     | 1.5143     |
+| FP16#1 | 21.6376     | 2.9239     |
+| INT8#0 | 9.6303     | 0.7510     |
+| INT8#1 | 9.6840     | 1.4893     |
+
+</td></tr> </table>
+
+* Configuration
   * frozen_model: frozen_model_1008.tar.gz
   * name: Xavier major: 7 minor: 2 memoryClockRate(GHz): 1.5
   * 300x300 input image
