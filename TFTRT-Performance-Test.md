@@ -1,6 +1,58 @@
 
 # TensorRT-Optimized Model on **Ball Detection** (Num Labels=1)
 
+## 2019-11-07
+### Xavier
+* Configuration
+  * frozen_model: frozen_model_1008.tar.gz (2 Layers)
+  * name: Xavier major: 7 minor: 2 memoryClockRate(GHz): 1.5
+  * 300x300 input image
+  * MAXN Mode
+* Result Table
+
+<table>
+<tr><th>Trial #1</th><th>Trial #2</th><th>Trial #3</th></tr>
+<tr><td>
+
+|  Name  |  Mean (ms) |  Std (ms)  |
+|  ----  |  --------- |  --------  |
+| Natv#0 | 16.4362     | 1.0536     |
+| Natv#1 | 15.9741     | 0.9583     |
+| FP32#0 | 12.7899     | 0.4875     |
+| FP32#1 | 13.1085     | 0.5765     |
+| FP16#0 | 17.3344     | 1.5256     |
+| FP16#1 | 14.5195     | 1.0740     |
+| INT8#0 | 10.2896     | 0.3867     |
+| INT8#1 | 9.3673     | 0.6543     |
+
+</td><td>
+
+|  Name  |  Mean (ms) |  Std (ms)  |
+|  ----  |  --------- |  --------  |
+| Natv#0 | 16.7766     | 1.4341     |
+| Natv#1 | 16.1763     | 1.0922     |
+| FP32#0 | 12.1145     | 0.3669     |
+| FP32#1 | 11.9947     | 0.3428     |
+| FP16#0 | 9.2679     | 0.8712     |
+| FP16#1 | 9.3211     | 0.7777     |
+| INT8#0 | 13.3608     | 0.3241     |
+| INT8#1 | 11.4201     | 0.3370     |
+
+</td><td>
+
+|  Name  |  Mean (ms) |  Std (ms)  |
+|  ----  |  --------- |  --------  |
+| Natv#0 | 16.5408     | 1.4451     |
+| Natv#1 | 16.2504     | 1.2100     |
+| FP32#0 | 12.8942     | 0.3769     |
+| FP32#1 | 12.8255     | 0.3048     |
+| FP16#0 | 10.2084     | 0.5969     |
+| FP16#1 | 10.0501     | 0.5174     |
+| INT8#0 | 11.3559     | 0.3109     |
+| INT8#1 | 9.9948     | 0.4544     |
+
+</td></tr> </table>
+
 ## 2019-11-06
 ### Xavier
 * Configuration
