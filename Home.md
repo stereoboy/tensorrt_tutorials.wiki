@@ -1,3 +1,6 @@
+## References
+* https://developer.download.nvidia.com/video/gputechconf/gtc/2019/presentation/s9926-tensor-core-performance-the-ultimate-guide.pdf
+
 ## Docker Setup
 ### Nvidia Tensorflow Container 19.08 (nvcr.io/nvidia/tensorflow:19.08-py3)
 * tensorflow 1.14.0
