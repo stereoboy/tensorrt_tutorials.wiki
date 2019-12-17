@@ -5,6 +5,7 @@
 | --- | --- | --- | --- | --- | --- |
 | QPS w/ loadgen overhead | 662.56 |211.59 | 368.99 | 473.68 | 473.93 |
 | QPS w/o loadgen overhead | 669.99 | 212.80 | 371.46 | 477.80 | 477.82 | 
+| Memory Maximal Frequency (MHz) | 2133 | 1066 | 1333 | 1600 | 1600 |
 
 # Logs
 
