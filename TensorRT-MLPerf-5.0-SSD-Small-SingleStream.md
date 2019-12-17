@@ -7,6 +7,11 @@
 | QPS w/o loadgen overhead | 669.99 | 212.80 | 371.46 | 477.80 | 477.82 | 
 | Memory Maximal Frequency (MHz) | 2133 | 1066 | 1333 | 1600 | 1600 |
 
+* Graphical Env (e.g. GNOME Desktop Window Env) does not affect the performance
+```sh
+$ systemctl set-default multi-user.target // into TEXT mode
+$ systemctl set-default graphical.target // into GRAPHICAL Mode
+```
 # Logs
 
 ## MODE_10W
