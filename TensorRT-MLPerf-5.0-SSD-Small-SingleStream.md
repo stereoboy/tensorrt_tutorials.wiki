@@ -1,7 +1,7 @@
 # Overview
 * QPS(Query Per Second)
 
-|     | MAXN (8 Core) | MODE_10W (2 Core) | MODE_15W (4 Core) | MODE_30W_6CORE | MODE_30_2CORE |
+|     | MAXN (8Core) | MODE_10W (2Core) | MODE_15W (4Core) | MODE_30W_6CORE | MODE_30_2CORE |
 | --- | --- | --- | --- | --- | --- |
 | QPS w/ loadgen overhead | 662.56 |211.59 | 368.99 | 473.68 | 473.93 |
 | QPS w/o loadgen overhead | 669.99 | 212.80 | 371.46 | 477.80 | 477.82 | 
