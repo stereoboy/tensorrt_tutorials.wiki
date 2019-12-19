@@ -2,6 +2,7 @@
 ## References
 * devblog article about MLPerf 5.0 and TensorRT ([Link](https://devblogs.nvidia.com/nvidia-mlperf-v05-ai-inference/))
   * SSD-MobileNetV1 300x300
+
   |     | Single Stream | Multi Stream |
   | --- | --- | --- |
   | SSD MobileNet-v1 | 665 fps | 102 fps |
