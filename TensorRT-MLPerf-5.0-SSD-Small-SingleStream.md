@@ -2,6 +2,13 @@
 * QPS(Query Per Second)
 
 * [Power Mode](https://www.jetsonhacks.com/2018/10/07/nvpmodel-nvidia-jetson-agx-xavier-developer-kit/)
+  * Modes
+
+   |  0  |  1  |  2  |  3  |  4  |  5  |  6  |
+   | --- | --- | --- | --- | --- | --- | --- |
+   | MAXN | MODE_10W | MODE_15W	| MODE_30W _ALL | MODE_30W _6CORE | MODE_30W _4CORE | MODE_30W _2CORE |
+
+  * Command
   ```sh
   sudo nvpmodel -m 0
   ```
