@@ -1,5 +1,5 @@
 ## Contents
-* [2019-09-26](https://github.com/stereoboy/tensorrt_tutorials/wiki/Performance-Verification-by-Version#2019-09-26)
+* [2019-09-26](#2019-09-26)
 ## 2019-09-26
 | Type | Ubuntu | Cuda | Tensorflow | TensorRT | INT8 (ms) | FP16 (ms) |
 | --- | --- | --- | --- | --- | --- | --- |
