@@ -25,11 +25,11 @@
   $ systemctl set-default graphical.target // into GRAPHICAL Mode
   ```
 # Logs
-* [MODE_10W](https://github.com/stereoboy/tensorrt_tutorials/wiki/TensorRT-MLPerf-5.0-SSD-Small-SingleStream#mode_10w)
-* [MODE_15W](https://github.com/stereoboy/tensorrt_tutorials/wiki/TensorRT-MLPerf-5.0-SSD-Small-SingleStream#mode_15w)
-* [MODE_30W_6CORE](https://github.com/stereoboy/tensorrt_tutorials/wiki/TensorRT-MLPerf-5.0-SSD-Small-SingleStream#mode_30w_6core)
-* [MODE_30W_2CORE](https://github.com/stereoboy/tensorrt_tutorials/wiki/TensorRT-MLPerf-5.0-SSD-Small-SingleStream#mode_30w_2core)
-* [MAXN](https://github.com/stereoboy/tensorrt_tutorials/wiki/TensorRT-MLPerf-5.0-SSD-Small-SingleStream#maxn)
+* [MODE_10W](https://github.com/stereoboy/tensorrt_tutorials/wiki/TensorRT-MLPerf-5.0-Xavier-SSD-Small-SingleStream#mode_10w)
+* [MODE_15W](https://github.com/stereoboy/tensorrt_tutorials/wiki/TensorRT-MLPerf-5.0-Xavier-SSD-Small-SingleStream#mode_15w)
+* [MODE_30W_6CORE](https://github.com/stereoboy/tensorrt_tutorials/wiki/TensorRT-MLPerf-5.0-Xavier-SSD-Small-SingleStream#mode_30w_6core)
+* [MODE_30W_2CORE](https://github.com/stereoboy/tensorrt_tutorials/wiki/TensorRT-MLPerf-5.0-Xavier-SSD-Small-SingleStream#mode_30w_2core)
+* [MAXN](https://github.com/stereoboy/tensorrt_tutorials/wiki/TensorRT-MLPerf-5.0-Xavier-SSD-Small-SingleStream#maxn)
 * [MAXN  synchronized setup](https://github.com/stereoboy/tensorrt_tutorials/wiki/TensorRT-MLPerf-5.0-Xavier-SSD-Small-SingleStream#maxn--synchronized-execution)
 
 ## MAXN  synchronized execution
