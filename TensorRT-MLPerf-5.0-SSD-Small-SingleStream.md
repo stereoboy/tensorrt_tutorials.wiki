@@ -1,6 +1,7 @@
 # Overview
 * QPS(Query Per Second)
 
+* [Power Mode](https://www.jetsonhacks.com/2018/10/07/nvpmodel-nvidia-jetson-agx-xavier-developer-kit/)
 |     | MAXN (8Core) | MODE_10W (2Core) | MODE_15W (4Core) | MODE_30W_6CORE | MODE_30_2CORE |
 | --- | --- | --- | --- | --- | --- |
 | QPS w/ loadgen overhead | 662.56 |211.59 | 368.99 | 473.68 | 473.93 |
@@ -13,6 +14,10 @@
   $ systemctl set-default graphical.target // into GRAPHICAL Mode
   ```
 # Logs
+* [MODE_10W](https://github.com/stereoboy/tensorrt_tutorials/wiki/TensorRT-MLPerf-5.0-SSD-Small-SingleStream#mode_10w)
+* [MODE_15W](https://github.com/stereoboy/tensorrt_tutorials/wiki/TensorRT-MLPerf-5.0-SSD-Small-SingleStream#mode_15w)
+* [MODE_30W_6CORE](https://github.com/stereoboy/tensorrt_tutorials/wiki/TensorRT-MLPerf-5.0-SSD-Small-SingleStream#mode_30w_6core)
+* [MODE_30W_2CORE](https://github.com/stereoboy/tensorrt_tutorials/wiki/TensorRT-MLPerf-5.0-SSD-Small-SingleStream#mode_30w_2core)
 
 ## MODE_10W
 
