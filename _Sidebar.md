@@ -4,4 +4,4 @@
   - [[TensorRT Optimized Model on Ball Detection]]
   - [[TensorRT Optimized Model on COCO]]
 - [[TensorRT MLPerf 5.0]]
-  - [[TensorRT MLPerf 5.0 SSD Small SingleStream]]
+  - [[TensorRT MLPerf 5.0 Xavier SSD Small SingleStream]]
