@@ -1,9 +1,9 @@
 # Contents
-* [TensorRT-Optimized Model on **Ball Detection**](https://github.com/stereoboy/tensorrt_tutorials/wiki/TFTRT-Performance-Test#tensorrt-optimized-model-on-ball-detection-num-labels1)
-* [TensorRT-Optimized Model on COCO](https://github.com/stereoboy/tensorrt_tutorials/wiki/TFTRT-Performance-Test#tensorrt-optimized-model-on-coco)
-* [Performance Verification by Version](https://github.com/stereoboy/tensorrt_tutorials/wiki/TFTRT-Performance-Test#performance-verification-by-version) 
+* [2019-11-07](https://github.com/stereoboy/tensorrt_tutorials/wiki/TFTRT-Performance-Test#2019-11-07)
+* [2019-11-06](https://github.com/stereoboy/tensorrt_tutorials/wiki/TFTRT-Performance-Test#2019-11-06)
+* [2019-11-05](https://github.com/stereoboy/tensorrt_tutorials/wiki/TFTRT-Performance-Test#2019-11-05)
+* [2019-10-25](https://github.com/stereoboy/tensorrt_tutorials/wiki/TFTRT-Performance-Test#2019-10-25)
 
-# TensorRT-Optimized Model on **Ball Detection** (Num Labels=1)
 ## 2019-11-07
 ### Xavier
 * Configuration
@@ -420,13 +420,3 @@
 | FP16#1 | 24.4911     | 1.0932     |
 | INT8#0 | 15.9543     | 1.7658     |
 | INT8#1 | 16.2979     | 2.5637     |
-
-# TensorRT-Optimized Model on **COCO**
-
-# Performance Verification by Version
-| Type | Ubuntu | Cuda | Tensorflow | TensorRT | INT8 (ms) | FP16 (ms) |
-| --- | --- | --- | --- | --- | --- | --- |
-| docker nvcr.io/nvidia/tensorflow:19.06-py3 | 16.04 | 10.1 | 1.13.1 | 5.1.5 | 2.3 | 2.7 |
-| docker nvcr.io/nvidia/tensorflow:19.08-py3 | 18.04 | 10.1 | 1.14.0 | 5.1.5 | 2.7 | 3.0 |
-| Native | 18.04 | 10.0 | 1.13.1 | 5.1.5 | 2.3 | 2.7 |
-| Native | 18.04 | 10.0 | 1.14.0 | 5.1.5 | Run Failed | Run Failed |
