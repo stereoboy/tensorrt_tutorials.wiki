@@ -2,8 +2,8 @@
 * [TensorRT-Optimized Model on **Ball Detection**](https://github.com/stereoboy/tensorrt_tutorials/wiki/TFTRT-Performance-Test#tensorrt-optimized-model-on-ball-detection-num-labels1)
 * [TensorRT-Optimized Model on COCO](https://github.com/stereoboy/tensorrt_tutorials/wiki/TFTRT-Performance-Test#tensorrt-optimized-model-on-coco)
 * [Version](https://github.com/stereoboy/tensorrt_tutorials/wiki/TFTRT-Performance-Test#version) 
-# TensorRT-Optimized Model on **Ball Detection** (Num Labels=1)
 
+# TensorRT-Optimized Model on **Ball Detection** (Num Labels=1)
 ## 2019-11-07
 ### Xavier
 * Configuration
@@ -420,6 +420,8 @@
 | FP16#1 | 24.4911     | 1.0932     |
 | INT8#0 | 15.9543     | 1.7658     |
 | INT8#1 | 16.2979     | 2.5637     |
+
+# TensorRT-Optimized Model on **COCO**
 
 # Version
 | Type | Ubuntu | Cuda | Tensorflow | TensorRT | INT8 (ms) | FP16 (ms) |
