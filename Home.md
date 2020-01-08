@@ -2,7 +2,8 @@
 * https://developer.download.nvidia.com/video/gputechconf/gtc/2019/presentation/s9926-tensor-core-performance-the-ultimate-guide.pdf
 
 ## Docker Setup
-### Nvidia Tensorflow Container 
+### Nvidia Tensorflow Container 19.10
+* https://docs.nvidia.com/deeplearning/frameworks/tensorflow-release-notes/rel_19.10.html
 * https://docs.nvidia.com/deeplearning/frameworks/tf-trt-user-guide/index.html
 
 
