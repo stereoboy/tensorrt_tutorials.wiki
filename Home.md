@@ -2,7 +2,13 @@
 * https://developer.download.nvidia.com/video/gputechconf/gtc/2019/presentation/s9926-tensor-core-performance-the-ultimate-guide.pdf
 
 ## Docker Setup
-### Nvidia Tensorflow Container 19.08 (nvcr.io/nvidia/tensorflow:19.08-py3)
+### Nvidia Tensorflow Container 
+* https://docs.nvidia.com/deeplearning/frameworks/tf-trt-user-guide/index.html
+
+
+
+### Deprecated
+#### Nvidia Tensorflow Container 19.08 (nvcr.io/nvidia/tensorflow:19.08-py3)
 * tensorflow 1.14.0
 * tensorRT 5.1.5.0
 * https://docs.nvidia.com/deeplearning/frameworks/tensorflow-release-notes/running.html#running
@@ -10,8 +16,6 @@
 $ docker build  -f ./docker/Dockerfile -t tf-trt .
 $ docker run --gpus all --privileged --rm --name tf-trt -it -v ~/work2:/work2  tf-trt /bin/bash
 ```
-
-### Deprecated
 #### tensorflow 1.13.1-gpu-py3-jupyter
 * tensorflow 1.13.1
 * tensorRT 5.0.5
