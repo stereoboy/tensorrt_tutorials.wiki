@@ -1,4 +1,4 @@
-# MLPerf5.0 for NVIDIA
+# MLPerf5.0
 https://github.com/mlperf/inference_results_v0.5
 
 # MLPerf5.0 for NVIDIA
