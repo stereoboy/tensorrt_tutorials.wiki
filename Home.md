@@ -3,11 +3,29 @@
 
 ## Docker Setup
 ### Nvidia Tensorflow Container 19.10
+* https://docs.nvidia.com/deeplearning/sdk/tensorrt-archived/index.html#trt_6
 * https://docs.nvidia.com/deeplearning/frameworks/tensorflow-release-notes/rel_19.10.html
 * https://docs.nvidia.com/deeplearning/frameworks/tf-trt-user-guide/index.html
 
+```sh
+XSOCK=/tmp/.X11-unix
+XAUTH=/tmp/.docker.xauth
+touch $XAUTH
+xauth nlist $DISPLAY | sed -e 's/^..../ffff/' | xauth -f $XAUTH nmerge -
 
+docker run  --gpus=all -dt -it \
+        --volume=$XSOCK:$XSOCK:rw \
+        --volume=$XAUTH:$XAUTH:rw \
+        --env="XAUTHORITY=${XAUTH}" \
+        --env="DISPLAY=${DISPLAY}" \
+        --env="NVIDIA_DRIVER_CAPABILITIES=all" \
+        -v <work_dir>:/work \
+        -w /work \
+        --name tf-trt6-con \
+   tf-trt6:latest
 
+docker exec -it tf-trt6-con /bin/bash
+```
 ### Deprecated
 #### Nvidia Tensorflow Container 19.08 (nvcr.io/nvidia/tensorflow:19.08-py3)
 * tensorflow 1.14.0
