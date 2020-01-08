@@ -21,6 +21,7 @@ docker run  --gpus=all -dt -it \
         --env="NVIDIA_DRIVER_CAPABILITIES=all" \
         -v <work_dir>:/work \
         -w /work \
+        --privileged \
         --name tf-trt6-con \
    tf-trt6:latest
 
