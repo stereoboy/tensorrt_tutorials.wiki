@@ -1,7 +1,15 @@
 ## References
 * https://developer.download.nvidia.com/video/gputechconf/gtc/2019/presentation/s9926-tensor-core-performance-the-ultimate-guide.pdf
 
-## Docker Setup
+## Install on Jetson Xavier
+* Install tensorflow on jetson platform
+  * https://docs.nvidia.com/deeplearning/frameworks/install-tf-jetson-platform/index.html#install
+```sh
+sudo python3 -m pip install google-pasta
+sudo python3 -m pip install wrapt
+sudo python3 -m pip install --force-reinstall --pre --extra-index-url https://developer.download.nvidia.com/compute/redist/jp/v42 tensorflow-gpu==1.14.0+nv19.09
+```
+## Install on Docker Container
 ### Nvidia Tensorflow Container 19.10
 * https://docs.nvidia.com/deeplearning/sdk/tensorrt-archived/index.html#trt_6
 * https://docs.nvidia.com/deeplearning/frameworks/tensorflow-release-notes/rel_19.10.html
@@ -62,9 +70,6 @@ RUN useradd -rm -d /home/ubuntu -s /bin/bash -g root -G sudo -u 1000 ubuntu
 USER ubuntu
 WORKDIR /home/ubuntu
 ```
-## Install on Jetson Xavier
-* Install tensorflow on jetson platform
-  * https://docs.nvidia.com/deeplearning/frameworks/install-tf-jetson-platform/index.html#install
 
 ## Setup
 * Download and extract [base trained data & label data](https://github.com/stereoboy/tensorrt_tutorials/releases/download/v0.1.0/tensorrt_tutorials_data.tar.gz)
