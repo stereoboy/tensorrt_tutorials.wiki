@@ -102,6 +102,7 @@ WORKDIR /home/ubuntu
 ### nvidia_tftrt_dli_resource
 * Download `tensorflow/models`
   ```sh
+  mkdir -p tensorflow && cd tensorflow
   git clone https://github.com/tensorflow/models.git 
   ```
 * Edit `.bashrc`
