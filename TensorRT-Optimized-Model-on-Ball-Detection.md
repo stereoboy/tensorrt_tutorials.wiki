@@ -352,19 +352,6 @@
 </td></tr> </table>
 
 ## 2019-10-25
-* Configuration
-  * frozen_model: frozen_model_0904.tar.gz
-  * name: GeForce RTX 2080 Ti major: 7 minor: 5 memoryClockRate(GHz): 1.545
-  * 300x300 input image 
-* Result Table
-
-  | Name | Try 1 Avg (msec) | Try 1 Std (msec) | Try 2 Avg (msec) | Try 2 Std (msec) |
-  | ---| --- | --- | --- | --- |
-  | Native |  4.0909 | 0.2130 | 4.8502 | 0.1176 | 
-  | FP32   |  3.7312 | 0.0684 | 3.7657 | 0.0771 |
-  | FP16   |  3.1881 | 0.0773 | 3.1875 | 0.0737 |
-  | INT8   |  3.0779 | 0.0718 | 2.9412 | 0.1227 |
-
 ### Xavier
 * Configuration
   * frozen_model: frozen_model_0904.tar.gz
