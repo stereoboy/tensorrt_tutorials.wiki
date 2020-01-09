@@ -7,7 +7,13 @@
 ```sh
 sudo python3 -m pip install google-pasta
 sudo python3 -m pip install wrapt
-sudo python3 -m pip install --force-reinstall --pre --extra-index-url https://developer.download.nvidia.com/compute/redist/jp/v42 tensorflow-gpu==1.14.0+nv19.09
+sudo python3 -m pip install tensorboard==1.15.0 tensorflow-estimator==1.15.1
+sudo python3 -m pip install opt-einsum>=2.3.2
+sudo python3 -m pip install keras_preprocessing==1.0.5 keras_applications==1.0.8
+sudo python3 -m pip install --pre --extra-index-url https://developer.download.nvidia.com/compute/redist/jp/v43 tensorflow-gpu==1.15.0+nv19.12
+```
+```sh
+sudo python3 -m pip install tqdm
 ```
 ## Install on Docker Container
 ### Nvidia Tensorflow Container 19.10
