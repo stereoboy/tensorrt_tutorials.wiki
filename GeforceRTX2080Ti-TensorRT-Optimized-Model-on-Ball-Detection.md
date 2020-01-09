@@ -10,7 +10,7 @@
   * 300x300 input image 
 
 <table>
-<tr><th>Trial #4</th><th>Trial #5</th><th>Trial #6</th></tr>
+<tr><th>Trial #1</th><th>Trial #2</th><th>Trial #3</th></tr>
 <tr><td>
 
 |  Name  |  Mean (ms) |  Std (ms)  |
@@ -39,7 +39,16 @@
 
 </td><td>
 
-
+|  Name  |  Mean (ms) |  Std (ms)  |
+|  ----  |  --------- |  --------  |
+| Natv#0 | 5.4786     | 0.2180     |
+| Natv#1 | 6.5752     | 0.4334     |
+| FP32#0 | 3.6297     | 0.7506     |
+| FP32#1 | 3.5322     | 0.0682     |
+| FP16#0 | 3.2369     | 0.3312     |
+| FP16#1 | 3.1335     | 0.0796     |
+| INT8#0 | 3.1133     | 0.2169     |
+| INT8#1 | 3.0525     | 0.0644     |
 
 </td></tr> </table>
 
