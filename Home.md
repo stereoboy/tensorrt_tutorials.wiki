@@ -62,6 +62,10 @@ RUN useradd -rm -d /home/ubuntu -s /bin/bash -g root -G sudo -u 1000 ubuntu
 USER ubuntu
 WORKDIR /home/ubuntu
 ```
+## Install on Jetson Xavier
+* Install tensorflow on jetson platform
+  * https://docs.nvidia.com/deeplearning/frameworks/install-tf-jetson-platform/index.html#install
+
 ## Setup
 * Download and extract [base trained data & label data](https://github.com/stereoboy/tensorrt_tutorials/releases/download/v0.1.0/tensorrt_tutorials_data.tar.gz)
 ```
