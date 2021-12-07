@@ -2,8 +2,6 @@
 ```sh
 $ python3 -m pip install tensorflow==1.13.1
 ```
-* `import_pb_to_tensorboard.py`
-
 * Run `import_pb_to_tensorboard.py`
 ```sh
 $ python3 ./import_pb_to_tensorboard.py \
