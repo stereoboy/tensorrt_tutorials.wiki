@@ -1,4 +1,4 @@
-* install tensorflow==1.13.1
+* install `tensorflow==1.13.1`
 ```sh
 $ python3 -m pip install tensorflow==1.13.1
 ```
