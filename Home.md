@@ -1,5 +1,6 @@
 ## References
 * https://developer.download.nvidia.com/video/gputechconf/gtc/2019/presentation/s9926-tensor-core-performance-the-ultimate-guide.pdf
+* https://docs.nvidia.com/deeplearning/sdk/tensorrt-support-matrix/index.html#hardware-precision-matrix
 
 ## Install on Jetson Xavier
 * Install tensorflow on jetson platform
