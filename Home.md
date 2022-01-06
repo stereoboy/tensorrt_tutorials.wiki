@@ -1,6 +1,7 @@
 ## References
 * https://developer.download.nvidia.com/video/gputechconf/gtc/2019/presentation/s9926-tensor-core-performance-the-ultimate-guide.pdf
-* https://docs.nvidia.com/deeplearning/sdk/tensorrt-support-matrix/index.html
+* TensorRT Support Matrix
+  * https://docs.nvidia.com/deeplearning/sdk/tensorrt-support-matrix/index.html
 ## Install on Jetson Xavier
 * Install tensorflow on jetson platform
   * https://docs.nvidia.com/deeplearning/frameworks/install-tf-jetson-platform/index.html#install
